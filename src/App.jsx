@@ -11,6 +11,7 @@ import ProjectDetailsPage from "./pages/ProjectDetailsPage";
 import ContactPage from "./pages/ContactPage";
 import TermsConditionsPage from "./pages/TermsConditionsPage";
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
+import AllVideoPrivacyPage from "./pages/privacy/allvideoprivacy";
 import AboutUsPage from "./pages/AboutUsPage";
 import FAQsPage from "./pages/FAQsPage";
 import LicensingPage from "./pages/LicensingPage";
@@ -44,6 +45,7 @@ function App() {
               <Route path="/privacy" element={<PrivacyPolicyPage />} />
               <Route path="/terms-and-conditions" element={<TermsConditionsPage />} />
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+              <Route path="/allvideo-privacy" element={<AllVideoPrivacyPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
           </main>
