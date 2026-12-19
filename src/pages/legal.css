@@ -1,0 +1,354 @@
+/* Shared legal-page theme: Terms, Privacy, Licensing */
+
+.terms-page,
+.privacy-page,
+.licensing-page {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.terms-page .container,
+.privacy-page .container,
+.licensing-page .container {
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* hero */
+.terms-hero,
+.privacy-hero,
+.licensing-hero {
+  position: relative;
+  padding: 180px 0 72px;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  display: none;
+}
+
+.blob,
+.blob-1,
+.blob-2,
+.blob-3 {
+  display: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin: 0 0 20px;
+  color: var(--ink);
+}
+
+.hero-description,
+.hero-description-secondary {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 60ch;
+  margin: 0;
+}
+
+.hero-description-secondary {
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+/* content sections */
+.terms-content,
+.privacy-content,
+.licenses-section,
+.pricing-section,
+.faq-section,
+.privacy-apps-grid {
+  padding: 64px 0 96px;
+}
+
+.terms-sections,
+.privacy-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.terms-section-card,
+.privacy-section-card {
+  border-top: 1px solid var(--line);
+  padding: 36px 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  margin: 0;
+}
+
+.terms-section-card:last-of-type,
+.privacy-section-card:last-of-type {
+  border-bottom: 1px solid var(--line);
+}
+
+.terms-section-title,
+.privacy-section-title,
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 16px;
+}
+
+.terms-section-content,
+.privacy-section-content,
+.terms-text,
+.privacy-text {
+  color: var(--muted);
+  line-height: 1.75;
+  font-size: 0.96rem;
+}
+
+.terms-section-content p,
+.privacy-section-content p {
+  margin: 0 0 12px;
+}
+
+.terms-list,
+.privacy-list {
+  margin: 12px 0;
+  padding-left: 20px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.terms-list li,
+.privacy-list li {
+  margin-bottom: 6px;
+}
+
+.terms-link,
+.privacy-link,
+.terms-section-content a,
+.privacy-section-content a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.terms-section-content strong,
+.privacy-section-content strong {
+  color: var(--ink);
+}
+
+/* licensing / app cards */
+.licenses-grid,
+.privacy-apps-grid,
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.license-card,
+.privacy-app-card,
+.pricing-card {
+  background: var(--bg);
+  border: none;
+  border-radius: 0;
+  padding: 32px 28px;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: background 0.2s ease;
+}
+
+.license-card:hover,
+.privacy-app-card:hover,
+.pricing-card:hover {
+  background: var(--accent-soft);
+}
+
+.license-name,
+.privacy-app-name,
+.pricing-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+.license-description,
+.privacy-app-description,
+.pricing-description {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.privacy-app-tag,
+.pricing-badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 4px 10px;
+  width: fit-content;
+}
+
+.pricing-price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.price-amount {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.price-period {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.pricing-features {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pricing-features li {
+  font-size: 0.88rem;
+  color: var(--muted);
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.pricing-features li::before {
+  content: '→';
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
+
+.pricing-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  padding: 12px 22px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pricing-button:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.pricing-card.featured,
+.pricing-card.popular {
+  background: var(--surface);
+  outline: 1px solid var(--accent);
+}
+
+/* faq items inside legal pages */
+.faq-list {
+  border-top: 1px solid var(--line);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0;
+}
+
+.faq-question {
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.faq-answer {
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+/* feature items */
+.feature-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px 0;
+}
+
+.feature-icon {
+  font-family: var(--font-mono);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.feature-text {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.section-header,
+.section-description {
+  margin-bottom: 40px;
+}
+
+.section-description {
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 60ch;
+}
